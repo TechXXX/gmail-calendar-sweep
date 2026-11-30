@@ -1,0 +1,22 @@
+{
+  "run_id": "20261130_165119",
+  "generated_at": "2026-11-30T16:51:27.312031+00:00",
+  "query": "in:anywhere -in:chats newer_than:2d",
+  "summary": {
+    "candidate_count": 1,
+    "scanned_message_count": 49,
+    "top_category": "delivery (1)",
+    "highest_confidence": 4,
+    "new_candidates": 0,
+    "category_counts": {
+      "delivery": 1
+    },
+    "new_category_counts": {},
+    "confidence_counts": {
+      "4": 1
+    }
+  },
+  "candidate_hashes": [
+    "d2af703ccf9ae46b004905b6cd6ab60a2cf6ae2e7e938ef8d115df3d4fc91236"
+  ]
+}
