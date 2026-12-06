@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-05T14:18:08.047002+00:00",
-  "latest_run_id": "20261205_141743",
+  "generated_at": "2026-12-06T14:21:58.672112+00:00",
+  "latest_run_id": "20261206_142139",
   "runs": [
+    {
+      "run_id": "20261206_142139",
+      "generated_at": "2026-12-06T14:21:47.114884+00:00",
+      "query": "in:anywhere -in:chats newer_than:2d",
+      "candidate_count": 0,
+      "new_candidates": 0,
+      "scanned_message_count": 28,
+      "would_create": 0,
+      "skipped_existing_preview": 0,
+      "skipped_ambiguous_preview": 0,
+      "created": 0,
+      "skipped_existing_create": 0,
+      "skipped_ambiguous_create": 0,
+      "skipped_duplicate_create": 0,
+      "failed": 0,
+      "dry_run": false,
+      "paths": {
+        "discover": "./20261206_142139/discover.json",
+        "preview": "./20261206_142139/preview.json",
+        "create": "./20261206_142139/create.json"
+      }
+    },
     {
       "run_id": "20261205_141743",
       "generated_at": "2026-12-05T14:17:53.669176+00:00",
