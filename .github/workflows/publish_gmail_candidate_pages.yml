@@ -71,12 +71,6 @@ jobs:
             --calendar-name "${CALENDAR_NAME}" \
             --run-id "${RUN_ID}"
 
-      - name: Upload private operator artifacts
-        uses: actions/upload-artifact@v6
-        with:
-          name: gmail-candidate-output-${{ env.RUN_ID }}
-          path: output/
-
       - name: Decide weekly email schedule
         run: |
           if [ "${{ inputs.force_weekly_email }}" = "true" ] || [ "$(TZ=Europe/Berlin date +%u)" = "1" ]; then
