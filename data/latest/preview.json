@@ -1,6 +1,6 @@
 {
-  "run_id": "20261206_142139",
-  "generated_at": "2026-12-06T14:21:54.421259+00:00",
+  "run_id": "20261207_165540",
+  "generated_at": "2026-12-07T16:56:00.240161+00:00",
   "query": "in:anywhere -in:chats newer_than:2d",
   "calendar_name": "Email-Derived Events",
   "summary": {
