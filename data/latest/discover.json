@@ -1,26 +1,28 @@
 {
-  "run_id": "20261216_010607",
-  "generated_at": "2026-12-16T01:06:19.468679+00:00",
+  "run_id": "20261216_155622",
+  "generated_at": "2026-12-16T15:56:30.630945+00:00",
   "query": "in:anywhere -in:chats newer_than:2d",
   "summary": {
-    "candidate_count": 2,
-    "scanned_message_count": 40,
+    "candidate_count": 3,
+    "scanned_message_count": 45,
     "top_category": "delivery (2)",
     "highest_confidence": 5,
-    "new_candidates": 2,
+    "new_candidates": 1,
     "category_counts": {
-      "delivery": 2
+      "delivery": 2,
+      "event": 1
     },
     "new_category_counts": {
-      "delivery": 2
+      "event": 1
     },
     "confidence_counts": {
       "5": 1,
-      "4": 1
+      "4": 2
     }
   },
   "candidate_hashes": [
     "34ff8c90d9401fb55a7635809928ce061172a167a795f17df5ed8c9b74c7ce15",
-    "bb43e8fbc3b7db722432defc0e70910b28489e69bef85b530e64f2bda6c5fd24"
+    "bb43e8fbc3b7db722432defc0e70910b28489e69bef85b530e64f2bda6c5fd24",
+    "cd9f7e3f02b0c2630f1020e50150d51a6f2f9046737b1eb5f6440f2ef8c588d6"
   ]
 }
