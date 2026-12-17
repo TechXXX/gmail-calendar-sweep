@@ -1,0 +1,20 @@
+{
+  "run_id": "20261217_113829",
+  "generated_at": "2026-12-17T11:38:50.566472+00:00",
+  "query": "in:anywhere -in:chats newer_than:2d",
+  "calendar_name": "Email-Derived Events",
+  "summary": {
+    "row_count": 3,
+    "would_create": 0,
+    "skipped_existing": 0,
+    "skipped_ambiguous": 3,
+    "skipped_duplicate": 0,
+    "outcome_counts": {
+      "skipped_ambiguous": 3
+    },
+    "category_counts": {
+      "delivery": 2,
+      "event": 1
+    }
+  }
+}
