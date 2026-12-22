@@ -1,16 +1,25 @@
 {
-  "run_id": "20261221_125511",
-  "generated_at": "2026-12-21T12:55:18.842003+00:00",
+  "run_id": "20261222_123801",
+  "generated_at": "2026-12-22T12:38:12.648373+00:00",
   "query": "in:anywhere -in:chats newer_than:2d",
   "summary": {
-    "candidate_count": 0,
-    "scanned_message_count": 53,
-    "top_category": "n/a",
-    "highest_confidence": 0,
-    "new_candidates": 0,
-    "category_counts": {},
-    "new_category_counts": {},
-    "confidence_counts": {}
+    "candidate_count": 2,
+    "scanned_message_count": 35,
+    "top_category": "travel (2)",
+    "highest_confidence": 5,
+    "new_candidates": 2,
+    "category_counts": {
+      "travel": 2
+    },
+    "new_category_counts": {
+      "travel": 2
+    },
+    "confidence_counts": {
+      "5": 2
+    }
   },
-  "candidate_hashes": []
+  "candidate_hashes": [
+    "44f7cdd0fbf57f8078d520921470db9dcde4b2606c9e757bb25ebd5d20847dcc",
+    "14dca52cf924223e66fc45f7a8e7d7e052f459de3b2597500003febe3d0bb1b7"
+  ]
 }
