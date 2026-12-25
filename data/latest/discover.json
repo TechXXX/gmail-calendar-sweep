@@ -1,10 +1,10 @@
 {
-  "run_id": "20261224_122311",
-  "generated_at": "2026-12-24T12:23:17.213698+00:00",
+  "run_id": "20261225_120847",
+  "generated_at": "2026-12-25T12:08:56.458537+00:00",
   "query": "in:anywhere -in:chats newer_than:2d",
   "summary": {
     "candidate_count": 0,
-    "scanned_message_count": 34,
+    "scanned_message_count": 29,
     "top_category": "n/a",
     "highest_confidence": 0,
     "new_candidates": 0,
