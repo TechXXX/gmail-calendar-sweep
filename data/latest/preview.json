@@ -1,15 +1,20 @@
 {
-  "run_id": "20270101_133712",
-  "generated_at": "2027-01-01T13:37:30.372235+00:00",
+  "run_id": "20270102_120943",
+  "generated_at": "2027-01-02T12:10:00.482017+00:00",
   "query": "in:anywhere -in:chats newer_than:2d",
   "calendar_name": "Email-Derived Events",
   "summary": {
-    "row_count": 0,
-    "would_create": 0,
+    "row_count": 2,
+    "would_create": 1,
     "skipped_existing": 0,
-    "skipped_ambiguous": 0,
+    "skipped_ambiguous": 1,
     "skipped_duplicate": 0,
-    "outcome_counts": {},
-    "category_counts": {}
+    "outcome_counts": {
+      "would_create": 1,
+      "skipped_ambiguous": 1
+    },
+    "category_counts": {
+      "travel": 2
+    }
   }
 }
